@@ -1,0 +1,319 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#f8f9fc;
+}
+nav{
+    background:#08111d;
+    padding:15px;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#F1FC78;
+}
+header{
+    background-color:#0D2B78;
+    text-align:center;
+    padding:40px;
+}
+header h2{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#f3ff6d;
+    font-size:55px;
+    margin-bottom:10px;
+}
+header p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(214, 238, 94);
+    font-size:20px;
+}
+.design{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    padding:60px;
+    background:white;
+}
+.design img{
+    width:350px;
+    border-radius:20px;
+}
+.design-content{
+    flex:1;
+}
+.design-content h2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:#0D2B78;
+    font-size:50px;
+    margin-bottom:15px;
+}
+.design-content p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+.design-content li{
+    margin-top: 20px;
+    margin-bottom:8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.fabrication{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    padding:60px;
+    background:#eef5ff;
+}
+.fabrication img{
+    width:350px;
+    border-radius:20px;
+}
+.fabrication-content{
+    flex:1;
+}
+.fabrication-content h2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:#0D2B78;
+    font-size:50px;
+    margin-bottom:15px;
+}
+.fabrication-content p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+.fabrication-content li{
+    margin-top: 20px;
+    margin-bottom:8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.Milling{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    padding:60px;
+    background:white;
+}
+.Milling img{
+    width:350px;
+    border-radius:20px;
+}
+.milling-content{
+    flex:1;
+}
+.milling-content h2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:#0D2B78;
+    font-size:50px;
+    margin-bottom:15px;
+}
+.milling-content p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+.milling-content li{
+    margin-top: 20px;
+    margin-bottom:8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.Service{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    padding:60px;
+    background:#eef5ff;
+}
+.Service img{
+    width:350px;
+    border-radius:20px;
+}
+.service-content{
+    flex:1;
+}
+.service-content h2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:#0D2B78;
+    font-size:50px;
+    margin-bottom:15px;
+}
+.service-content p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+.service-content li{
+    margin-top: 20px;
+    margin-bottom:8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.contact-us{
+    background:#0D1B2A;
+    color:white;
+    text-align:center;
+    padding:60px;
+}
+.contact-us h1{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#F1FC78;
+    font-size:50px;
+    margin-bottom:20px;
+}
+.contact-us p{
+    margin-bottom:15px;
+    line-height:1.8;
+}
+.contact-details h3{
+    color:#F1FC78;
+    margin-top:20px;
+}
+.contact-us button{
+    margin-top:25px;
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:#F1FC78;
+    color:#0D1B2A;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.contact-us button:hover{
+    transform:scale(1.05);
+}
+footer{
+    background:#08111d;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+@media screen and (max-width:768px){
+    nav{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:10px;
+        padding:12px;
+    }
+    nav a{
+        font-size:16px;
+        margin:5px;
+    }
+    header{
+        padding:25px;
+    }
+
+    header h2{
+        font-size:28px !important;
+    }
+
+    header p{
+        font-size:16px;
+    }
+
+    .design,
+    .fabrication,
+    .Milling,
+    .Service{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+        padding:30px 15px;
+    }
+
+    .design img,
+    .fabrication img,
+    .Milling img,
+    .Service img{
+        width:80%;
+        max-width:250px;
+        height:auto;
+        margin:auto;
+    }
+
+    .design-content h2,
+    .fabrication-content h2,
+    .milling-content h2,
+    .service-content h2{
+        font-size:28px !important;
+        margin-bottom:15px;
+    }
+
+    .design-content h3,
+    .fabrication-content h3,
+    .milling-content h3,
+    .service-content h3{
+        font-size:22px;
+        margin-top:15px;
+    }
+
+    .design-content p,
+    .fabrication-content p,
+    .milling-content p,
+    .service-content p{
+        font-size:16px;
+        line-height:1.6;
+        text-align:center;
+    }
+
+    .design-content ul,
+    .fabrication-content ul,
+    .milling-content ul,
+    .service-content ul{
+        padding-left:0;
+        list-style-position:inside;
+    }
+    .design-content li,
+    .fabrication-content li,
+    .milling-content li,
+    .service-content li{
+        margin-bottom:8px;
+        font-size:16px;
+    }
+    .contact-us{
+        padding:35px 15px;
+    }
+
+    .contact-us h1{
+        font-size:30px;
+    }
+
+    .contact-us p{
+        font-size:16px;
+    }
+
+    .contact-details h3{
+        font-size:20px;
+    }
+
+    .contact-us button{
+        width:80%;
+        max-width:250px;
+        font-size:16px;
+    }
+
+    footer{
+        font-size:14px;
+        padding:15px;
+    }
+}
